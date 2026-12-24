@@ -6,7 +6,7 @@ pipeline {
         DOCKERHUB_REPOSITORY = 'company-website'
         DOCKERHUB_CREDENTIAL_ID = 'DOCKERHUB_CREDENTIAL_ID'
 
-        GITHUB_REPOSITORY_URL = 'GITHUB_REPOSITORY_URL'
+        GITHUB_REPOSITORY_URL = 'https://github.com/yyadavv84-dot/company-website.git'
 
         APP_NAME = 'company-website'
         IMAGE_TAG = "${BUILD_NUMBER}"
